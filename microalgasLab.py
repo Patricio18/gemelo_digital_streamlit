@@ -442,9 +442,9 @@ with st.sidebar:
             cantidad_inicial_planktothrix = st.number_input(":orange[Planktothrix]", min_value=0.0, max_value=1000.0, value=2.0, step=0.1)
     
     with st.expander("📈Tasa máxima de crecimiento μmax (d⁻¹)", expanded=False):
-            mu_maxChlorella = st.number_input(":green[Chlorella]", min_value=0.0, max_value=5.0, value=1.2, step=0.001)
-            mu_maxScenedesmus = st.number_input(":blue[Scenedesmus]", min_value=0.0, max_value=5.0, value=1.5, step=0.001)
-            mu_maxPlanktothrix = st.number_input(":orange[Planktothrix]", min_value=0.0, max_value=5.0, value=2.0, step=0.001)
+            mu_maxChlorella = st.number_input(":green[Chlorella]", min_value=0.000, max_value=5.000, value=1.2, step=0.001)
+            mu_maxScenedesmus = st.number_input(":blue[Scenedesmus]", min_value=0.000, max_value=5.000, value=1.5, step=0.001)
+            mu_maxPlanktothrix = st.number_input(":orange[Planktothrix]", min_value=0.000, max_value=5.000, value=2.0, step=0.001)
 
     with st.expander("🔋Coeficiente de sustrato", expanded=False):
             kn_chlorella = st.number_input(":green[Chlorella]", min_value=0.0001, max_value=100.0, value=8.584, step=0.1)
